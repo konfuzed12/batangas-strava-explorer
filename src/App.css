@@ -1,0 +1,217 @@
+
+.app {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.app h1 {
+  margin-bottom: 8px;
+}
+
+.app p {
+  margin-bottom: 20px;
+}
+
+.map {
+  width: 100%;
+  height: 600px;
+  border-radius: 12px;
+}
+
+.explorer-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 20px;
+  align-items: start;
+}
+
+.map-container {
+  min-width: 0;
+}
+
+.map {
+  width: 100%;
+  height: 650px;
+  border-radius: 12px;
+}
+
+.selection-panel {
+  padding: 20px;
+  background: #f3f4f6;
+  color: #222;
+  border-radius: 12px;
+  min-height: 200px;
+}
+
+.selection-panel h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .explorer-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map {
+    height: 450px;
+  }
+}
+.selection-panel {
+  color: #222222;
+}
+
+.selection-panel h2,
+.selection-panel h3,
+.selection-panel p {
+  color: #222222;
+}
+
+.municipality-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #222;
+  background: white;
+}
+
+.search-results {
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.search-result {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 4px;
+  text-align: left;
+  border: none;
+  border-radius: 6px;
+  background: #f3f4f6;
+  color: #222;
+  cursor: pointer;
+}
+
+.search-result:hover {
+  background: #dbeafe;
+}
+.activity-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.activity-card h4 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 17px;
+}
+
+.activity-card p {
+  margin: 6px 0;
+  color: #475569;
+  font-size: 14px;
+}
+
+.activity-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.activity-summary div {
+  display: flex;
+  flex-direction: column;
+  background: #eff6ff;
+  padding: 12px 8px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.activity-summary strong {
+  color: #1d4ed8;
+  font-size: 16px;
+}
+
+.activity-summary span {
+  color: #64748b;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.activity-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.filter-button {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  background: white;
+  color: #475569;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.filter-button:hover {
+  background: #eff6ff;
+}
+
+.filter-button.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+.activity-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+.activity-sort select {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: white;
+  color: #334155;
+  cursor: pointer;
+}
+.activity-details {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  color: #555;
+}
+
+.activity-details p {
+  margin: 8px 0;
+}
+
+.activity-card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-2px);
+}
