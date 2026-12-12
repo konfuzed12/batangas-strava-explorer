@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from "react";
 import { MapContainer, TileLayer, GeoJSON, useMap } from "react-leaflet";
 import { booleanPointInPolygon, centroid } from "@turf/turf";
@@ -22,6 +23,7 @@ type MunicipalityProperties = {
 };
 
 type MunicipalityFeature = Feature<Geometry, MunicipalityProperties>;
+
 type StravaActivity = {
   id: number;
   name: string;
@@ -55,21 +57,20 @@ function MapZoom({ selectedFeature }: { selectedFeature: Feature | null }) {
 }
 
 function App() {
-  const [municipalities, setMunicipalities] = useState<FeatureCollection<
-    Geometry,
-    MunicipalityProperties
-  > | null>(null);
+  const [municipalities, setMunicipalities] =
+    useState<FeatureCollection<Geometry, MunicipalityProperties> | null>(null);
 
-  const [province, setProvince] = useState<Feature<
-    Polygon | MultiPolygon
-  > | null>(null);
+  const [province, setProvince] =
+    useState<Feature<Polygon | MultiPolygon> | null>(null);
 
-  const [selectedFeature, setSelectedFeature] = useState<Feature | null>(null);
+  const [selectedFeature, setSelectedFeature] =
+    useState<Feature | null>(null);
 
   const [selectedMunicipality, setSelectedMunicipality] = useState("");
   const [activityFilter, setActivityFilter] = useState("All");
-  const [activitySort, setActivitySort] = useState("newest");  
+  const [activitySort, setActivitySort] = useState("newest");
   const [expandedActivity, setExpandedActivity] = useState<number | null>(null);
+
   const [activities] = useState<StravaActivity[]>([
     {
       id: 1,
@@ -92,23 +93,38 @@ function App() {
       location: "Lipa City",
     },
   ]);
+
+  // Filter activities by selected location and activity type
   const filteredActivities = activities.filter(
     (activity) =>
       activity.location === selectedMunicipality &&
       (activityFilter === "All" || activity.type === activityFilter),
   );
+
+  // Sort activities
   const sortedActivities = [...filteredActivities].sort((a, b) => {
     switch (activitySort) {
       case "oldest":
-        return new Date(a.start_date).getTime() - new Date(b.start_date).getTime();
+        return (
+          new Date(a.start_date).getTime() -
+          new Date(b.start_date).getTime()
+        );
+
       case "longest":
         return b.distance - a.distance;
+
       case "shortest":
         return a.distance - b.distance;
+
       default:
-        return new Date(b.start_date).getTime() - new Date(a.start_date).getTime();
+        return (
+          new Date(b.start_date).getTime() -
+          new Date(a.start_date).getTime()
+        );
     }
   });
+
+  // Activity summary statistics
   const totalDistance = filteredActivities.reduce(
     (total, activity) => total + activity.distance,
     0,
@@ -118,9 +134,11 @@ function App() {
     (total, activity) => total + activity.total_elevation_gain,
     0,
   );
+
   const [error, setError] = useState("");
   const [searchQuery, setSearchQuery] = useState("");
 
+  // Load GeoJSON files
   useEffect(() => {
     async function loadGeoJSON() {
       try {
@@ -153,7 +171,9 @@ function App() {
         setMunicipalities(municipalityData);
         setProvince(batangasProvince);
       } catch (err) {
-        setError(err instanceof Error ? err.message : "Unknown loading error.");
+        setError(
+          err instanceof Error ? err.message : "Unknown loading error.",
+        );
       }
     }
 
@@ -235,6 +255,7 @@ function App() {
                 layer.on("click", () => {
                   setSelectedMunicipality(name);
                   setSelectedFeature(feature as Feature);
+                  setExpandedActivity(null);
                 });
               }}
             />
@@ -244,9 +265,11 @@ function App() {
         <aside className="selection-panel">
           <h2>Explore Batangas</h2>
           <p>Explore all 34 cities and municipalities.</p>
+
           <p className="location-count">
             {batangasMunicipalities.features.length} locations available
           </p>
+
           <input
             type="text"
             placeholder="Search municipality..."
@@ -259,7 +282,8 @@ function App() {
             {searchQuery && filteredMunicipalities.length > 0 ? (
               filteredMunicipalities.map(
                 (municipality: MunicipalityFeature, index: number) => {
-                  const name = municipality.properties?.shapeName ?? "Unknown";
+                  const name =
+                    municipality.properties?.shapeName ?? "Unknown";
 
                   return (
                     <button
@@ -269,6 +293,7 @@ function App() {
                         setSelectedMunicipality(name);
                         setSelectedFeature(municipality as Feature);
                         setSearchQuery("");
+                        setExpandedActivity(null);
                       }}
                     >
                       {name}
@@ -288,6 +313,7 @@ function App() {
           {selectedMunicipality ? (
             <>
               <h2>{selectedMunicipality}</h2>
+
               <p>
                 {[
                   "Batangas City",
@@ -300,7 +326,10 @@ function App() {
                   : "Municipality"}{" "}
                 • Batangas, Philippines
               </p>
+
               <h3>Strava Activities</h3>
+
+              {/* Activity type filters */}
               <div className="activity-filters">
                 {["All", "Run", "Ride", "Walk"].map((type) => (
                   <button
@@ -310,12 +339,33 @@ function App() {
                         ? "filter-button active"
                         : "filter-button"
                     }
-                    onClick={() => setActivityFilter(type)}
+                    onClick={() => {
+                      setActivityFilter(type);
+                      setExpandedActivity(null);
+                    }}
                   >
                     {type === "All" ? "All Activities" : type}
                   </button>
                 ))}
               </div>
+
+              {/* Activity sorting */}
+              <div className="activity-sort">
+                <label htmlFor="activity-sort">Sort by:</label>
+
+                <select
+                  id="activity-sort"
+                  value={activitySort}
+                  onChange={(e) => setActivitySort(e.target.value)}
+                >
+                  <option value="newest">Newest First</option>
+                  <option value="oldest">Oldest First</option>
+                  <option value="longest">Longest Distance</option>
+                  <option value="shortest">Shortest Distance</option>
+                </select>
+              </div>
+
+              {/* Activity summary */}
               {filteredActivities.length > 0 && (
                 <div className="activity-summary">
                   <div>
@@ -335,17 +385,20 @@ function App() {
                 </div>
               )}
 
-              {filteredActivities.length > 0 ? (
-                filteredActivities.map((activity) => (
+              {/* Activity cards */}
+              {sortedActivities.length > 0 ? (
+                sortedActivities.map((activity) => (
                   <div
-  className="activity-card"
-  key={activity.id}
-  onClick={() =>
-    setExpandedActivity(
-      expandedActivity === activity.id ? null : activity.id,
-    )
-  }
->
+                    className="activity-card"
+                    key={activity.id}
+                    onClick={() =>
+                      setExpandedActivity(
+                        expandedActivity === activity.id
+                          ? null
+                          : activity.id,
+                      )
+                    }
+                  >
                     <h4>{activity.name}</h4>
 
                     <p>{activity.type}</p>
@@ -376,6 +429,38 @@ function App() {
                       <strong>Elevation Gain:</strong>{" "}
                       {activity.total_elevation_gain} m
                     </p>
+
+                    {/* Expandable activity details */}
+                    {expandedActivity === activity.id && (
+                      <div className="activity-details">
+                        <hr />
+
+                        <p>
+                          <strong>Activity ID:</strong> {activity.id}
+                        </p>
+
+                        <p>
+                          <strong>Activity Type:</strong> {activity.type}
+                        </p>
+
+                        <p>
+                          <strong>Full Date:</strong>{" "}
+                          {new Date(activity.start_date).toLocaleString()}
+                        </p>
+
+                        <p>
+                          <strong>Location:</strong> {activity.location}
+                        </p>
+
+                        <p>
+                          <strong>Average Speed:</strong>{" "}
+                          {(
+                            (activity.distance / activity.moving_time) * 3.6
+                          ).toFixed(2)}{" "}
+                          km/h
+                        </p>
+                      </div>
+                    )}
                   </div>
                 ))
               ) : (
@@ -390,6 +475,7 @@ function App() {
 
       <div>
         <h3>Batangas Cities and Municipalities (34)</h3>
+
         <ul>
           {batangasMunicipalities.features.map(
             (municipality: MunicipalityFeature, index: number) => (
