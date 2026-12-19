@@ -2,7 +2,6 @@
 import { useEffect, useState } from "react";
 import {
   MapContainer,
-  TileLayer,
   GeoJSON,
   useMap,
 } from "react-leaflet";
@@ -282,44 +281,46 @@ function App() {
         {/* MAP */}
         <div className="map-container">
           <MapContainer
-            center={[13.95, 121.15]}
-            zoom={10}
-            scrollWheelZoom={true}
-            className="map"
-          >
+  center={[13.95, 121.15]}
+  zoom={10}
+  minZoom={8}
+  maxZoom={14}
+  scrollWheelZoom={true}
+  zoomControl={true}
+  className="map"
+>
             <MapZoom
-              selectedFeature={selectedFeature}
-            />
+  selectedFeature={selectedFeature ?? province}
+/>
 
-            <TileLayer
-              attribution="&copy; OpenStreetMap contributors"
-              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-            />
 
             {/* ORANGE MUNICIPALITY MAP */}
             <GeoJSON
               data={batangasMunicipalities as any}
               style={(feature) => {
-                const isSelected =
-                  feature?.properties?.shapeName ===
-                  selectedMunicipality;
+  const isSelected =
+    feature?.properties?.shapeName === selectedMunicipality;
 
-                return {
-                  color: isSelected
-                    ? "#9a3412"
-                    : "#ffffff",
-                  weight: isSelected ? 3 : 1.5,
-                  opacity: 1,
-                  fillColor: isSelected
-                    ? "#c2410c"
-                    : "#f97316",
-                  fillOpacity: isSelected ? 0.9 : 0.75,
-                };
-              }}
+  return {
+    color: "#ffffff",
+    weight: isSelected ? 2 : 1,
+    opacity: 1,
+    fillColor: isSelected ? "#c2410c" : "#f97316",
+    fillOpacity: isSelected ? 1 : 0.85,
+  };
+}}
               onEachFeature={(feature, layer) => {
                 const name =
                   feature.properties?.shapeName ??
                   "Unknown municipality";
+
+                  const polygonLayer = layer as L.Path;
+
+const element = polygonLayer.getElement();
+
+if (element instanceof SVGElement) {
+  element.style.cursor = "pointer";
+}
 
                 layer.bindTooltip(name, {
                   sticky: true,
@@ -327,7 +328,13 @@ function App() {
                 });
 
                 // Cast to Leaflet Path to enable setStyle().
-                const polygonLayer = layer as L.Path;
+                polygonLayer.on("add", () => {
+                  const element = polygonLayer.getElement();
+
+                  if (element instanceof SVGElement) {
+                    element.style.cursor = "pointer";
+                  }
+                });
 
                 // HOVER EFFECT.
                 polygonLayer.on("mouseover", () => {
@@ -361,8 +368,8 @@ function App() {
                   setSelectedFeature(feature as Feature);
                   setExpandedActivity(null);
                 });
-              }}
-            />
+              {"}"}}
+              }/>
           </MapContainer>
         </div>
 
