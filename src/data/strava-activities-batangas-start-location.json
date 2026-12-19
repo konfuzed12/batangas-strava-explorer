@@ -1,0 +1,1632 @@
+[
+  {
+    "id": 21046156787,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Nov 19, 2026, 12:10:59 PM",
+    "distance": 66.5,
+    "moving_time": 53.0,
+    "total_elevation_gain": 0.0,
+    "location": "Lipa City"
+  },
+  {
+    "id": 20983519327,
+    "name": "one lap walk",
+    "type": "Walk",
+    "start_date": "Nov 14, 2026, 12:02:55 PM",
+    "distance": 416.8,
+    "moving_time": 312.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20983518469,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Nov 14, 2026, 11:23:51 AM",
+    "distance": 5028.5,
+    "moving_time": 2165.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20907834383,
+    "name": "one lap",
+    "type": "Run",
+    "start_date": "Nov 8, 2026, 11:58:35 AM",
+    "distance": 401.1,
+    "moving_time": 142.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20907834266,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Nov 8, 2026, 11:20:52 AM",
+    "distance": 3323.0,
+    "moving_time": 1516.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20879944594,
+    "name": "short stc walk",
+    "type": "Walk",
+    "start_date": "Nov 6, 2026, 9:16:17 AM",
+    "distance": 515.8,
+    "moving_time": 335.0,
+    "total_elevation_gain": 2.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20867226215,
+    "name": "short stc walk",
+    "type": "Walk",
+    "start_date": "Nov 5, 2026, 9:31:44 AM",
+    "distance": 724.2,
+    "moving_time": 614.0,
+    "total_elevation_gain": 3.9,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20826667213,
+    "name": "vmall",
+    "type": "Walk",
+    "start_date": "Nov 2, 2026, 9:46:00 AM",
+    "distance": 269.6,
+    "moving_time": 262.0,
+    "total_elevation_gain": 2.2,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 20814346053,
+    "name": "Padre Garcia short walk",
+    "type": "Walk",
+    "start_date": "Nov 1, 2026, 10:06:59 AM",
+    "distance": 672.8,
+    "moving_time": 649.0,
+    "total_elevation_gain": 5.0,
+    "location": "Padre Garcia"
+  },
+  {
+    "id": 20813428937,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Nov 1, 2026, 9:06:26 AM",
+    "distance": 144.0,
+    "moving_time": 180.0,
+    "total_elevation_gain": 0.0,
+    "location": "Padre Garcia"
+  },
+  {
+    "id": 20813266893,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Nov 1, 2026, 8:53:18 AM",
+    "distance": 210.3,
+    "moving_time": 164.0,
+    "total_elevation_gain": 0.0,
+    "location": "Padre Garcia"
+  },
+  {
+    "id": 20802043751,
+    "name": "loyola",
+    "type": "Walk",
+    "start_date": "Oct 31, 2026, 10:55:39 AM",
+    "distance": 550.3,
+    "moving_time": 525.0,
+    "total_elevation_gain": 5.0,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 20699792874,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Oct 23, 2026, 12:10:35 PM",
+    "distance": 330.6,
+    "moving_time": 136.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20699755803,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Oct 23, 2026, 12:03:03 PM",
+    "distance": 603.9,
+    "moving_time": 429.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20699670729,
+    "name": "malvar run",
+    "type": "Run",
+    "start_date": "Oct 23, 2026, 11:39:48 AM",
+    "distance": 3007.7,
+    "moving_time": 1314.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 20673768819,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Oct 21, 2026, 11:45:21 AM",
+    "distance": 125.2,
+    "moving_time": 94.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20594739099,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Oct 15, 2026, 11:27:50 AM",
+    "distance": 3339.7,
+    "moving_time": 1623.0,
+    "total_elevation_gain": 19.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20538895930,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Oct 11, 2026, 9:30:56 AM",
+    "distance": 3403.2,
+    "moving_time": 1577.0,
+    "total_elevation_gain": 14.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20526067215,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Oct 10, 2026, 10:21:31 AM",
+    "distance": 2506.9,
+    "moving_time": 1291.0,
+    "total_elevation_gain": 12.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20429917642,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Oct 3, 2026, 8:25:06 AM",
+    "distance": 366.1,
+    "moving_time": 288.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20401234981,
+    "name": "famy ulit",
+    "type": "Velomobile",
+    "start_date": "Sep 30, 2026, 10:50:26 PM",
+    "distance": 83716.7,
+    "moving_time": 9299.0,
+    "total_elevation_gain": 819.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20363431996,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Sep 28, 2026, 10:50:44 AM",
+    "distance": 3046.7,
+    "moving_time": 2881.0,
+    "total_elevation_gain": 27.6,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20350021995,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Sep 27, 2026, 10:57:50 AM",
+    "distance": 2589.6,
+    "moving_time": 2519.0,
+    "total_elevation_gain": 15.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20289445919,
+    "name": "padre pio walk",
+    "type": "Walk",
+    "start_date": "Sep 22, 2026, 11:21:39 PM",
+    "distance": 1498.3,
+    "moving_time": 1081.0,
+    "total_elevation_gain": 15.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 20262735307,
+    "name": "loyola",
+    "type": "Walk",
+    "start_date": "Sep 21, 2026, 4:06:48 AM",
+    "distance": 295.8,
+    "moving_time": 237.0,
+    "total_elevation_gain": 0.0,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 19857829013,
+    "name": "malunggay pandesal ride",
+    "type": "Ride",
+    "start_date": "Aug 23, 2026, 12:18:01 AM",
+    "distance": 7135.9,
+    "moving_time": 1888.0,
+    "total_elevation_gain": 32.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19662883808,
+    "name": "buldak walk",
+    "type": "Walk",
+    "start_date": "Aug 9, 2026, 4:22:21 AM",
+    "distance": 2283.8,
+    "moving_time": 1924.0,
+    "total_elevation_gain": 20.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19506903773,
+    "name": "stc to victoria",
+    "type": "Velomobile",
+    "start_date": "Jul 28, 2026, 9:14:07 PM",
+    "distance": 29757.2,
+    "moving_time": 2921.0,
+    "total_elevation_gain": 135.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19362615492,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Jul 18, 2026, 10:35:09 AM",
+    "distance": 8971.3,
+    "moving_time": 7380.0,
+    "total_elevation_gain": 37.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19334275246,
+    "name": "work to jabee",
+    "type": "Walk",
+    "start_date": "Jul 16, 2026, 9:04:04 AM",
+    "distance": 1384.4,
+    "moving_time": 1012.0,
+    "total_elevation_gain": 2.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19226645804,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jul 8, 2026, 9:14:37 AM",
+    "distance": 42.2,
+    "moving_time": 32.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 19184648340,
+    "name": "sm lipa",
+    "type": "Walk",
+    "start_date": "Jul 5, 2026, 6:41:21 AM",
+    "distance": 906.2,
+    "moving_time": 560.0,
+    "total_elevation_gain": 25.7,
+    "location": "Lipa City"
+  },
+  {
+    "id": 19020081532,
+    "name": "Evening Ride",
+    "type": "Ride",
+    "start_date": "Jun 22, 2026, 10:03:18 AM",
+    "distance": 4801.8,
+    "moving_time": 1196.0,
+    "total_elevation_gain": 23.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18821683227,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Jun 7, 2026, 9:08:51 AM",
+    "distance": 5354.6,
+    "moving_time": 3033.0,
+    "total_elevation_gain": 11.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18821543040,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jun 7, 2026, 8:55:35 AM",
+    "distance": 1071.4,
+    "moving_time": 736.0,
+    "total_elevation_gain": 17.9,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18781508165,
+    "name": "ang pagbabalik",
+    "type": "Run",
+    "start_date": "Jun 4, 2026, 9:58:34 AM",
+    "distance": 3341.2,
+    "moving_time": 1740.0,
+    "total_elevation_gain": 20.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18767109663,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jun 3, 2026, 9:05:50 AM",
+    "distance": 1949.0,
+    "moving_time": 971.0,
+    "total_elevation_gain": 7.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18739765745,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jun 1, 2026, 9:02:46 AM",
+    "distance": 2368.7,
+    "moving_time": 1794.0,
+    "total_elevation_gain": 4.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18714778544,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "May 30, 2026, 11:11:19 AM",
+    "distance": 1175.9,
+    "moving_time": 939.0,
+    "total_elevation_gain": 2.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18702696651,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "May 29, 2026, 9:19:28 AM",
+    "distance": 1628.4,
+    "moving_time": 1155.0,
+    "total_elevation_gain": 3.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18641645990,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "May 24, 2026, 11:47:07 PM",
+    "distance": 787.2,
+    "moving_time": 788.0,
+    "total_elevation_gain": 7.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18432193249,
+    "name": "Morning Run",
+    "type": "Run",
+    "start_date": "May 9, 2026, 1:13:51 AM",
+    "distance": 132.2,
+    "moving_time": 44.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18331356995,
+    "name": "Labor Day run",
+    "type": "Run",
+    "start_date": "May 1, 2026, 10:59:53 AM",
+    "distance": 4741.2,
+    "moving_time": 2309.0,
+    "total_elevation_gain": 46.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18236916625,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Apr 24, 2026, 10:24:36 AM",
+    "distance": 587.5,
+    "moving_time": 183.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18236916520,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Apr 24, 2026, 9:49:54 AM",
+    "distance": 2558.8,
+    "moving_time": 1223.0,
+    "total_elevation_gain": 5.6,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18181705267,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Apr 20, 2026, 9:28:29 AM",
+    "distance": 1289.7,
+    "moving_time": 838.0,
+    "total_elevation_gain": 5.0,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 18154251726,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Apr 18, 2026, 7:28:40 AM",
+    "distance": 530.4,
+    "moving_time": 412.0,
+    "total_elevation_gain": 0.0,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 18089881250,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Apr 13, 2026, 10:07:55 AM",
+    "distance": 5015.2,
+    "moving_time": 2583.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 18063886168,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Apr 11, 2026, 9:48:13 AM",
+    "distance": 5032.7,
+    "moving_time": 2238.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18062474840,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Apr 11, 2026, 8:31:20 AM",
+    "distance": 1000.4,
+    "moving_time": 377.0,
+    "total_elevation_gain": 5.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18061931133,
+    "name": "Mainit na lakad",
+    "type": "Walk",
+    "start_date": "Apr 11, 2026, 7:11:49 AM",
+    "distance": 2327.4,
+    "moving_time": 1525.0,
+    "total_elevation_gain": 11.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 18040035851,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Apr 9, 2026, 11:09:00 AM",
+    "distance": 1365.0,
+    "moving_time": 1215.0,
+    "total_elevation_gain": 15.4,
+    "location": "Lipa City"
+  },
+  {
+    "id": 18026588862,
+    "name": "consuelo walk",
+    "type": "Walk",
+    "start_date": "Apr 8, 2026, 9:49:29 AM",
+    "distance": 3121.9,
+    "moving_time": 2542.0,
+    "total_elevation_gain": 50.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17968458453,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Apr 3, 2026, 10:36:52 PM",
+    "distance": 1772.8,
+    "moving_time": 1466.0,
+    "total_elevation_gain": 51.3,
+    "location": "Calaca"
+  },
+  {
+    "id": 17961291607,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Apr 3, 2026, 10:06:39 AM",
+    "distance": 547.7,
+    "moving_time": 212.0,
+    "total_elevation_gain": 4.8,
+    "location": "Calatagan"
+  },
+  {
+    "id": 17945960466,
+    "name": "Padre Garcia - Lipa Bypass",
+    "type": "Velomobile",
+    "start_date": "Apr 2, 2026, 5:35:58 AM",
+    "distance": 11552.8,
+    "moving_time": 815.0,
+    "total_elevation_gain": 264.3,
+    "location": "Padre Garcia"
+  },
+  {
+    "id": 17945471758,
+    "name": "Lunch Walk",
+    "type": "Walk",
+    "start_date": "Apr 2, 2026, 3:33:26 AM",
+    "distance": 631.4,
+    "moving_time": 548.0,
+    "total_elevation_gain": 4.9,
+    "location": "San Juan"
+  },
+  {
+    "id": 17944160987,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Apr 1, 2026, 11:37:32 PM",
+    "distance": 890.5,
+    "moving_time": 722.0,
+    "total_elevation_gain": 5.1,
+    "location": "San Juan"
+  },
+  {
+    "id": 17943323691,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Apr 1, 2026, 9:58:20 PM",
+    "distance": 1004.0,
+    "moving_time": 764.0,
+    "total_elevation_gain": 14.1,
+    "location": "San Juan"
+  },
+  {
+    "id": 17935038493,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Apr 1, 2026, 9:10:08 AM",
+    "distance": 1188.1,
+    "moving_time": 830.0,
+    "total_elevation_gain": 11.4,
+    "location": "San Juan"
+  },
+  {
+    "id": 17934453102,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Apr 1, 2026, 7:50:22 AM",
+    "distance": 508.3,
+    "moving_time": 262.0,
+    "total_elevation_gain": 4.7,
+    "location": "San Juan"
+  },
+  {
+    "id": 17922753377,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Mar 31, 2026, 9:41:45 AM",
+    "distance": 5012.7,
+    "moving_time": 2294.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17898644394,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Mar 29, 2026, 9:39:33 AM",
+    "distance": 2621.5,
+    "moving_time": 2617.0,
+    "total_elevation_gain": 24.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17881494156,
+    "name": "walk to work",
+    "type": "Walk",
+    "start_date": "Mar 27, 2026, 9:57:02 PM",
+    "distance": 1025.4,
+    "moving_time": 716.0,
+    "total_elevation_gain": 8.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17825577165,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Mar 23, 2026, 10:16:31 AM",
+    "distance": 343.9,
+    "moving_time": 125.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17800325602,
+    "name": "short stc loop",
+    "type": "Run",
+    "start_date": "Mar 21, 2026, 10:12:30 AM",
+    "distance": 1011.4,
+    "moving_time": 407.0,
+    "total_elevation_gain": 2.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17800139199,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Mar 21, 2026, 8:33:34 AM",
+    "distance": 5443.3,
+    "moving_time": 5128.0,
+    "total_elevation_gain": 25.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17788972264,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Mar 20, 2026, 9:28:16 AM",
+    "distance": 5072.0,
+    "moving_time": 2547.0,
+    "total_elevation_gain": 28.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17740183102,
+    "name": "SM LOOP 2",
+    "type": "Run",
+    "start_date": "Mar 16, 2026, 9:33:13 AM",
+    "distance": 5133.2,
+    "moving_time": 2715.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17730204502,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Mar 15, 2026, 10:58:49 AM",
+    "distance": 5024.9,
+    "moving_time": 2588.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17706184238,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Mar 13, 2026, 9:05:20 AM",
+    "distance": 2232.6,
+    "moving_time": 1709.0,
+    "total_elevation_gain": 3.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17683049180,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Mar 11, 2026, 9:31:42 AM",
+    "distance": 1521.6,
+    "moving_time": 1120.0,
+    "total_elevation_gain": 7.4,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17680411300,
+    "name": "Morning Run",
+    "type": "Run",
+    "start_date": "Mar 11, 2026, 2:09:49 AM",
+    "distance": 139.5,
+    "moving_time": 39.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17679372293,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Mar 10, 2026, 11:38:54 PM",
+    "distance": 363.8,
+    "moving_time": 283.0,
+    "total_elevation_gain": 2.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17658065591,
+    "name": "SM LOOP",
+    "type": "Run",
+    "start_date": "Mar 9, 2026, 9:28:19 AM",
+    "distance": 10031.4,
+    "moving_time": 5194.0,
+    "total_elevation_gain": 8.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17646846041,
+    "name": "chill run",
+    "type": "Run",
+    "start_date": "Mar 8, 2026, 11:02:39 AM",
+    "distance": 3006.8,
+    "moving_time": 1629.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17634874611,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Mar 7, 2026, 10:53:13 AM",
+    "distance": 5255.3,
+    "moving_time": 2625.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17598278033,
+    "name": "SM Loop",
+    "type": "Walk",
+    "start_date": "Mar 4, 2026, 9:49:19 AM",
+    "distance": 940.7,
+    "moving_time": 620.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17594762418,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Mar 3, 2026, 11:34:32 PM",
+    "distance": 788.5,
+    "moving_time": 573.0,
+    "total_elevation_gain": 5.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17586415042,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Mar 3, 2026, 10:43:30 AM",
+    "distance": 5100.2,
+    "moving_time": 2284.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17562026807,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Mar 1, 2026, 9:56:26 AM",
+    "distance": 3078.6,
+    "moving_time": 1605.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17550520581,
+    "name": "malvar 1 loop",
+    "type": "Run",
+    "start_date": "Feb 28, 2026, 10:44:05 AM",
+    "distance": 405.6,
+    "moving_time": 129.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17550375737,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Feb 28, 2026, 9:47:34 AM",
+    "distance": 5043.0,
+    "moving_time": 2791.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17512251232,
+    "name": "Morning Walk",
+    "type": "Walk",
+    "start_date": "Feb 24, 2026, 11:35:27 PM",
+    "distance": 968.3,
+    "moving_time": 701.0,
+    "total_elevation_gain": 9.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17502834636,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Feb 24, 2026, 5:52:49 AM",
+    "distance": 8949.3,
+    "moving_time": 2326.0,
+    "total_elevation_gain": 40.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17491644258,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Feb 23, 2026, 8:35:15 AM",
+    "distance": 1775.1,
+    "moving_time": 1257.0,
+    "total_elevation_gain": 14.1,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 17459362882,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Feb 20, 2026, 9:54:49 AM",
+    "distance": 9486.7,
+    "moving_time": 2406.0,
+    "total_elevation_gain": 95.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17448417182,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Feb 19, 2026, 9:37:43 AM",
+    "distance": 5022.6,
+    "moving_time": 2641.0,
+    "total_elevation_gain": 5.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17425229380,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Feb 17, 2026, 9:21:48 AM",
+    "distance": 5085.9,
+    "moving_time": 2469.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17415304582,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Feb 16, 2026, 12:27:58 PM",
+    "distance": 1006.5,
+    "moving_time": 474.0,
+    "total_elevation_gain": 10.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17415188430,
+    "name": "Evening Run",
+    "type": "Run",
+    "start_date": "Feb 16, 2026, 12:09:11 PM",
+    "distance": 1686.1,
+    "moving_time": 858.0,
+    "total_elevation_gain": 5.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17412444862,
+    "name": "Lunch Walk",
+    "type": "Walk",
+    "start_date": "Feb 16, 2026, 3:42:05 AM",
+    "distance": 2663.9,
+    "moving_time": 1954.0,
+    "total_elevation_gain": 10.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17404047760,
+    "name": "Evening Ride",
+    "type": "Ride",
+    "start_date": "Feb 15, 2026, 10:45:29 AM",
+    "distance": 4587.5,
+    "moving_time": 1108.0,
+    "total_elevation_gain": 16.4,
+    "location": "Malvar"
+  },
+  {
+    "id": 17403577848,
+    "name": "1 msc lap",
+    "type": "Run",
+    "start_date": "Feb 15, 2026, 10:35:49 AM",
+    "distance": 403.3,
+    "moving_time": 151.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17403504060,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Feb 15, 2026, 10:16:10 AM",
+    "distance": 1145.4,
+    "moving_time": 1054.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17403236626,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Feb 15, 2026, 9:17:06 AM",
+    "distance": 5293.7,
+    "moving_time": 1453.0,
+    "total_elevation_gain": 49.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17360398820,
+    "name": "lugaw walk",
+    "type": "Walk",
+    "start_date": "Feb 11, 2026, 8:59:38 AM",
+    "distance": 3291.8,
+    "moving_time": 2848.0,
+    "total_elevation_gain": 20.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17349532045,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Feb 10, 2026, 11:18:08 AM",
+    "distance": 2466.8,
+    "moving_time": 1758.0,
+    "total_elevation_gain": 17.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17348604677,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Feb 10, 2026, 9:29:35 AM",
+    "distance": 4027.2,
+    "moving_time": 2679.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17327337621,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Feb 8, 2026, 10:10:21 AM",
+    "distance": 7090.7,
+    "moving_time": 4763.0,
+    "total_elevation_gain": 52.9,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17315311683,
+    "name": "Evening Ride",
+    "type": "Ride",
+    "start_date": "Feb 7, 2026, 10:44:38 AM",
+    "distance": 4355.0,
+    "moving_time": 1104.0,
+    "total_elevation_gain": 18.4,
+    "location": "Malvar"
+  },
+  {
+    "id": 17314718749,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Feb 7, 2026, 9:52:55 AM",
+    "distance": 3113.8,
+    "moving_time": 1677.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17292383805,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Feb 5, 2026, 6:46:30 AM",
+    "distance": 789.1,
+    "moving_time": 683.0,
+    "total_elevation_gain": 0.0,
+    "location": "Lipa City"
+  },
+  {
+    "id": 17269743484,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Feb 3, 2026, 8:50:14 AM",
+    "distance": 10696.6,
+    "moving_time": 2746.0,
+    "total_elevation_gain": 55.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17258328909,
+    "name": "Night jog",
+    "type": "Run",
+    "start_date": "Feb 2, 2026, 9:26:32 AM",
+    "distance": 5157.2,
+    "moving_time": 2875.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17235628213,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 31, 2026, 9:09:19 AM",
+    "distance": 3051.0,
+    "moving_time": 1946.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17225476199,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 30, 2026, 7:55:41 AM",
+    "distance": 8678.6,
+    "moving_time": 6138.0,
+    "total_elevation_gain": 44.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17214548901,
+    "name": "Malvar run",
+    "type": "Run",
+    "start_date": "Jan 29, 2026, 8:54:34 AM",
+    "distance": 4924.8,
+    "moving_time": 2727.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17191510036,
+    "name": "Malvar run",
+    "type": "Run",
+    "start_date": "Jan 27, 2026, 9:02:02 AM",
+    "distance": 5219.5,
+    "moving_time": 2870.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17180577885,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 26, 2026, 8:48:16 AM",
+    "distance": 5102.6,
+    "moving_time": 3522.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17157995588,
+    "name": "Malvar run",
+    "type": "Run",
+    "start_date": "Jan 24, 2026, 8:43:43 AM",
+    "distance": 5044.6,
+    "moving_time": 2641.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17156989142,
+    "name": "Villa Luiciana",
+    "type": "Run",
+    "start_date": "Jan 24, 2026, 4:36:52 AM",
+    "distance": 246.9,
+    "moving_time": 100.0,
+    "total_elevation_gain": 2.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17146951548,
+    "name": "Consuelo walk",
+    "type": "Walk",
+    "start_date": "Jan 23, 2026, 7:17:00 AM",
+    "distance": 1429.0,
+    "moving_time": 1361.0,
+    "total_elevation_gain": 20.6,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17136993133,
+    "name": "Malvar run",
+    "type": "Run",
+    "start_date": "Jan 22, 2026, 9:19:57 AM",
+    "distance": 5047.8,
+    "moving_time": 2727.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17124905813,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 21, 2026, 7:56:33 AM",
+    "distance": 4334.9,
+    "moving_time": 2828.0,
+    "total_elevation_gain": 33.3,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17112940151,
+    "name": "Malvar run",
+    "type": "Run",
+    "start_date": "Jan 20, 2026, 9:07:53 AM",
+    "distance": 2997.0,
+    "moving_time": 1623.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17111643705,
+    "name": "Walter Tanauan to STC",
+    "type": "Walk",
+    "start_date": "Jan 20, 2026, 4:35:31 AM",
+    "distance": 5137.9,
+    "moving_time": 3566.0,
+    "total_elevation_gain": 8.3,
+    "location": "City of Tanauan"
+  },
+  {
+    "id": 17101766088,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 19, 2026, 8:58:10 AM",
+    "distance": 6966.0,
+    "moving_time": 5232.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17090093903,
+    "name": "Evening Walk",
+    "type": "Walk",
+    "start_date": "Jan 18, 2026, 10:17:58 AM",
+    "distance": 382.9,
+    "moving_time": 362.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17089426745,
+    "name": "Afternoon Walk",
+    "type": "Walk",
+    "start_date": "Jan 18, 2026, 9:32:26 AM",
+    "distance": 295.8,
+    "moving_time": 243.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17078471665,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "start_date": "Jan 17, 2026, 8:18:05 AM",
+    "distance": 5002.7,
+    "moving_time": 3230.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17067800364,
+    "name": "Evening Ride",
+    "type": "Ride",
+    "start_date": "Jan 16, 2026, 10:22:14 AM",
+    "distance": 1017.2,
+    "moving_time": 402.0,
+    "total_elevation_gain": 10.6,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17057890668,
+    "name": "Malvar walk",
+    "type": "Walk",
+    "start_date": "Jan 15, 2026, 7:53:58 AM",
+    "distance": 9714.6,
+    "moving_time": 6642.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17044336053,
+    "name": "kanluran ride",
+    "type": "Ride",
+    "start_date": "Jan 14, 2026, 9:24:48 AM",
+    "distance": 1781.1,
+    "moving_time": 573.0,
+    "total_elevation_gain": 10.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17032548325,
+    "name": "Malvar day 16",
+    "type": "Run",
+    "start_date": "Jan 13, 2026, 8:30:46 AM",
+    "distance": 8130.9,
+    "moving_time": 4398.0,
+    "total_elevation_gain": 17.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 17020205780,
+    "name": "birthday run",
+    "type": "Run",
+    "start_date": "Jan 12, 2026, 8:20:24 AM",
+    "distance": 2242.9,
+    "moving_time": 1067.0,
+    "total_elevation_gain": 3.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 17008990761,
+    "name": "Pre-bday run",
+    "type": "Run",
+    "start_date": "Jan 11, 2026, 7:56:55 AM",
+    "distance": 8516.8,
+    "moving_time": 5525.0,
+    "total_elevation_gain": 23.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16997947867,
+    "name": "Malvar day 15",
+    "type": "Run",
+    "start_date": "Jan 10, 2026, 8:27:33 AM",
+    "distance": 6101.8,
+    "moving_time": 3375.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16987379966,
+    "name": "Short ride",
+    "type": "Ride",
+    "start_date": "Jan 9, 2026, 8:09:48 AM",
+    "distance": 7537.0,
+    "moving_time": 2428.0,
+    "total_elevation_gain": 36.4,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16976902680,
+    "name": "Afternoon walk",
+    "type": "Walk",
+    "start_date": "Jan 8, 2026, 8:19:15 AM",
+    "distance": 4845.6,
+    "moving_time": 4399.0,
+    "total_elevation_gain": 39.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16965551076,
+    "name": "malvar day 14",
+    "type": "Run",
+    "start_date": "Jan 7, 2026, 8:30:37 AM",
+    "distance": 5034.7,
+    "moving_time": 2751.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16954002961,
+    "name": "Dahyun's home to Malvar v.v.",
+    "type": "Run",
+    "start_date": "Jan 6, 2026, 7:58:56 AM",
+    "distance": 11093.5,
+    "moving_time": 6675.0,
+    "total_elevation_gain": 49.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16952982198,
+    "name": "bmx",
+    "type": "Ride",
+    "start_date": "Jan 6, 2026, 7:24:54 AM",
+    "distance": 851.2,
+    "moving_time": 365.0,
+    "total_elevation_gain": 11.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16942736672,
+    "name": "Malvar day 13",
+    "type": "Run",
+    "start_date": "Jan 5, 2026, 8:21:40 AM",
+    "distance": 6265.8,
+    "moving_time": 3366.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16931929180,
+    "name": "Malvar day 12",
+    "type": "Run",
+    "start_date": "Jan 4, 2026, 8:47:36 AM",
+    "distance": 5443.8,
+    "moving_time": 3050.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16921062225,
+    "name": "Malvar day 11",
+    "type": "Run",
+    "start_date": "Jan 3, 2026, 8:51:22 AM",
+    "distance": 6268.1,
+    "moving_time": 3681.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16909338233,
+    "name": "walktrip sa stc",
+    "type": "Walk",
+    "start_date": "Jan 2, 2026, 6:36:42 AM",
+    "distance": 2939.0,
+    "moving_time": 1974.0,
+    "total_elevation_gain": 8.8,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16891047406,
+    "name": "malvar day 10",
+    "type": "Run",
+    "start_date": "Dec 31, 2025, 6:48:13 AM",
+    "distance": 10052.0,
+    "moving_time": 5663.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16881809275,
+    "name": "Malvar day 9",
+    "type": "Run",
+    "start_date": "Dec 30, 2025, 9:08:18 AM",
+    "distance": 5323.2,
+    "moving_time": 3303.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16871940610,
+    "name": "Malvar day 8",
+    "type": "Run",
+    "start_date": "Dec 29, 2025, 8:51:30 AM",
+    "distance": 5042.8,
+    "moving_time": 2908.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16861763101,
+    "name": "Malvar day 7",
+    "type": "Run",
+    "start_date": "Dec 28, 2025, 9:00:11 AM",
+    "distance": 5312.7,
+    "moving_time": 2995.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16851833984,
+    "name": "Malvar day 6",
+    "type": "Run",
+    "start_date": "Dec 27, 2025, 8:46:52 AM",
+    "distance": 5547.4,
+    "moving_time": 3393.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16841709010,
+    "name": "Bike para sa kape",
+    "type": "Ride",
+    "start_date": "Dec 26, 2025, 7:15:17 AM",
+    "distance": 4444.4,
+    "moving_time": 1584.0,
+    "total_elevation_gain": 32.7,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16836256889,
+    "name": "Calaca to home",
+    "type": "Velomobile",
+    "start_date": "Dec 25, 2025, 10:10:31 AM",
+    "distance": 55185.3,
+    "moving_time": 6337.0,
+    "total_elevation_gain": 671.7,
+    "location": "Calaca"
+  },
+  {
+    "id": 16834929372,
+    "name": "Calaca walk",
+    "type": "Walk",
+    "start_date": "Dec 25, 2025, 8:25:16 AM",
+    "distance": 867.2,
+    "moving_time": 826.0,
+    "total_elevation_gain": 23.0,
+    "location": "Calaca"
+  },
+  {
+    "id": 16818080795,
+    "name": "malvar day 5",
+    "type": "Run",
+    "start_date": "Dec 23, 2025, 8:45:15 AM",
+    "distance": 5214.9,
+    "moving_time": 3226.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16809366029,
+    "name": "Malvar 4",
+    "type": "Run",
+    "start_date": "Dec 22, 2025, 7:19:00 AM",
+    "distance": 9224.7,
+    "moving_time": 4935.0,
+    "total_elevation_gain": 20.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16800327433,
+    "name": "Malvar day 3",
+    "type": "Run",
+    "start_date": "Dec 21, 2025, 8:45:11 AM",
+    "distance": 6319.7,
+    "moving_time": 3005.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16783094874,
+    "name": "Malvar 2",
+    "type": "Run",
+    "start_date": "Dec 19, 2025, 8:03:12 AM",
+    "distance": 6027.7,
+    "moving_time": 3688.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16774357154,
+    "name": "Malvar run day 1",
+    "type": "Run",
+    "start_date": "Dec 18, 2025, 7:37:35 AM",
+    "distance": 6178.6,
+    "moving_time": 4030.0,
+    "total_elevation_gain": 0.0,
+    "location": "Malvar"
+  },
+  {
+    "id": 16596113306,
+    "name": "bayad tubig ride",
+    "type": "Ride",
+    "start_date": "Nov 29, 2025, 1:54:40 AM",
+    "distance": 1196.8,
+    "moving_time": 414.0,
+    "total_elevation_gain": 9.5,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 16588616346,
+    "name": "Bili ng niyog ride",
+    "type": "Ride",
+    "start_date": "Nov 28, 2025, 6:40:19 AM",
+    "distance": 1052.3,
+    "moving_time": 463.0,
+    "total_elevation_gain": 14.4,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 15726050305,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Sep 7, 2025, 9:22:34 AM",
+    "distance": 2765.3,
+    "moving_time": 796.0,
+    "total_elevation_gain": 15.4,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 15692145725,
+    "name": "Afternoon Ride",
+    "type": "Ride",
+    "start_date": "Sep 4, 2025, 9:22:45 AM",
+    "distance": 640.7,
+    "moving_time": 295.0,
+    "total_elevation_gain": 2.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 15632624004,
+    "name": "Gupit ride",
+    "type": "Ride",
+    "start_date": "Aug 30, 2025, 3:46:11 AM",
+    "distance": 2637.2,
+    "moving_time": 843.0,
+    "total_elevation_gain": 10.9,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 15453313477,
+    "name": "Barangay Hall",
+    "type": "Ride",
+    "start_date": "Aug 14, 2025, 7:27:54 AM",
+    "distance": 2074.3,
+    "moving_time": 1513.0,
+    "total_elevation_gain": 17.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14171141778,
+    "name": "Lunch Ride",
+    "type": "Ride",
+    "start_date": "Apr 14, 2025, 3:40:21 AM",
+    "distance": 27.9,
+    "moving_time": 56.0,
+    "total_elevation_gain": 0.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14151189425,
+    "name": "Para sa buko",
+    "type": "Walk",
+    "start_date": "Apr 12, 2025, 3:41:15 AM",
+    "distance": 430.5,
+    "moving_time": 321.0,
+    "total_elevation_gain": 2.2,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14112581741,
+    "name": "bili",
+    "type": "Ride",
+    "start_date": "Apr 8, 2025, 3:06:58 AM",
+    "distance": 1444.8,
+    "moving_time": 474.0,
+    "total_elevation_gain": 5.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14046210677,
+    "name": "san Agustin 7/11",
+    "type": "Ride",
+    "start_date": "Apr 1, 2025, 8:31:04 AM",
+    "distance": 8653.8,
+    "moving_time": 2614.0,
+    "total_elevation_gain": 37.0,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14017699509,
+    "name": "sponty",
+    "type": "Ride",
+    "start_date": "Mar 29, 2025, 9:16:42 AM",
+    "distance": 6317.3,
+    "moving_time": 1990.0,
+    "total_elevation_gain": 28.6,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 14016136385,
+    "name": "bili sa malapit",
+    "type": "Ride",
+    "start_date": "Mar 29, 2025, 3:20:33 AM",
+    "distance": 1315.6,
+    "moving_time": 497.0,
+    "total_elevation_gain": 5.1,
+    "location": "Santo Tomas"
+  },
+  {
+    "id": 13970239369,
+    "name": "Sponty ride",
+    "type": "Ride",
+    "start_date": "Mar 24, 2025, 6:08:59 AM",
+    "distance": 8914.1,
+    "moving_time": 2563.0,
+    "total_elevation_gain": 40.8,
+    "location": "Santo Tomas"
+  }
+]
