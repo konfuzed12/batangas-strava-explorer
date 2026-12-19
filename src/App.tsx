@@ -15,7 +15,7 @@ import type {
   FeatureCollection,
   Polygon,
   MultiPolygon,
-  Geometry,
+  Geometry, 
 } from "geojson";
 
 import municipalitiesUrl from "./data/batangas-municipalities.geojson?url";
@@ -100,8 +100,7 @@ function App() {
   const [searchQuery, setSearchQuery] = useState("");
   const [error, setError] = useState("");
 
-  // Load municipality boundaries, province boundary,
-  // and real Strava activities.
+  // Load project data.
   useEffect(() => {
     async function loadData() {
       try {
@@ -150,9 +149,7 @@ function App() {
         );
 
         if (!batangasProvince) {
-          throw new Error(
-            "Batangas province was not found."
-          );
+          throw new Error("Batangas province was not found.");
         }
 
         setMunicipalities(municipalityData);
@@ -203,8 +200,7 @@ function App() {
           .includes(searchQuery.toLowerCase())
     );
 
-  // Filter actual Strava activities by municipality
-  // and selected activity type.
+  // Filter Strava activities.
   const filteredActivities = activities.filter(
     (activity) =>
       activity.location === selectedMunicipality &&
@@ -300,41 +296,67 @@ function App() {
               url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
             />
 
+            {/* ORANGE MUNICIPALITY MAP */}
             <GeoJSON
               data={batangasMunicipalities as any}
-              style={(feature) => ({
-                color:
+              style={(feature) => {
+                const isSelected =
                   feature?.properties?.shapeName ===
-                  selectedMunicipality
-                    ? "#ea580c"
-                    : "#2563eb",
+                  selectedMunicipality;
 
-                weight:
-                  feature?.properties?.shapeName ===
-                  selectedMunicipality
-                    ? 4
-                    : 2,
-
-                fillColor:
-                  feature?.properties?.shapeName ===
-                  selectedMunicipality
-                    ? "#fb923c"
-                    : "#60a5fa",
-
-                fillOpacity:
-                  feature?.properties?.shapeName ===
-                  selectedMunicipality
-                    ? 0.5
-                    : 0.2,
-              })}
+                return {
+                  color: isSelected
+                    ? "#9a3412"
+                    : "#ffffff",
+                  weight: isSelected ? 3 : 1.5,
+                  opacity: 1,
+                  fillColor: isSelected
+                    ? "#c2410c"
+                    : "#f97316",
+                  fillOpacity: isSelected ? 0.9 : 0.75,
+                };
+              }}
               onEachFeature={(feature, layer) => {
                 const name =
                   feature.properties?.shapeName ??
                   "Unknown municipality";
 
-                layer.bindTooltip(name);
+                layer.bindTooltip(name, {
+                  sticky: true,
+                  direction: "auto",
+                });
 
-                layer.on("click", () => {
+                // Cast to Leaflet Path to enable setStyle().
+                const polygonLayer = layer as L.Path;
+
+                // HOVER EFFECT.
+                polygonLayer.on("mouseover", () => {
+                  polygonLayer.setStyle({
+                    fillColor: "#fb923c",
+                    fillOpacity: 0.95,
+                    weight: 2.5,
+                  });
+                });
+
+                // RESTORE STYLE.
+                polygonLayer.on("mouseout", () => {
+                  const isSelected =
+                    name === selectedMunicipality;
+
+                  polygonLayer.setStyle({
+                    color: isSelected
+                      ? "#9a3412"
+                      : "#ffffff",
+                    weight: isSelected ? 3 : 1.5,
+                    fillColor: isSelected
+                      ? "#c2410c"
+                      : "#f97316",
+                    fillOpacity: isSelected ? 0.9 : 0.75,
+                  });
+                });
+
+                // CLICK MUNICIPALITY.
+                polygonLayer.on("click", () => {
                   setSelectedMunicipality(name);
                   setSelectedFeature(feature as Feature);
                   setExpandedActivity(null);
@@ -353,8 +375,7 @@ function App() {
           </p>
 
           <p className="location-count">
-            {batangasMunicipalities.features.length}{" "}
-            locations available
+            {batangasMunicipalities.features.length} locations available
           </p>
 
           {/* MUNICIPALITY SEARCH */}
@@ -462,21 +483,10 @@ function App() {
                     setActivitySort(e.target.value)
                   }
                 >
-                  <option value="newest">
-                    Newest First
-                  </option>
-
-                  <option value="oldest">
-                    Oldest First
-                  </option>
-
-                  <option value="longest">
-                    Longest Distance
-                  </option>
-
-                  <option value="shortest">
-                    Shortest Distance
-                  </option>
+                  <option value="newest">Newest First</option>
+                  <option value="oldest">Oldest First</option>
+                  <option value="longest">Longest Distance</option>
+                  <option value="shortest">Shortest Distance</option>
                 </select>
               </div>
 
@@ -513,7 +523,7 @@ function App() {
                 </div>
               )}
 
-              {/* REAL STRAVA ACTIVITY CARDS */}
+              {/* STRAVA ACTIVITY CARDS */}
               {sortedActivities.length > 0 ? (
                 sortedActivities.map((activity) => (
                   <div
@@ -600,15 +610,13 @@ function App() {
                 ))
               ) : (
                 <p>
-                  No Strava activities found in this
-                  location.
+                  No Strava activities found in this location.
                 </p>
               )}
             </>
           ) : (
             <p>
-              Select a municipality on the map or search
-              above.
+              Select a municipality on the map or search above.
             </p>
           )}
         </aside>
